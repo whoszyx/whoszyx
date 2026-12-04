@@ -8,11 +8,13 @@
 
 I'm zyx, an independent developer building websites and Discord projects. I like taking an idea from a rough concept to something that works, and I'm currently exploring AI-assisted development.
 
-Featured project: [zyxflix](https://zyxflix.xo.je)
+## Featured project
+
+[![zyxflix](assets/zyxflix.png)](https://zyxflix.xo.je)
 
 ## Stats
 
-<img src="https://github-readme-stats.vercel.app/api?username=whoszyx&show_icons=true&rank_icon=github&bg_color=1b1226&title_color=ffffff&text_color=d2d6d8&icon_color=a56bd9&border_color=481873" alt="zyx's GitHub stats" height="165">
+<img src="assets/stats.svg" alt="zyx's GitHub stats" height="165">
 
 ## Languages
 
