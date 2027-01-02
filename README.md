@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Pixel cat sitting on a fence under a full moon" width="100%">
+<img src="assets/banner.png" alt="Pixel cat sitting on a fence under a full moon" width="100%">
 
 ### I build tools people actually use.
 
@@ -13,7 +13,7 @@ Founder of [Devyard](https://github.com/devyardlabs) · Morocco 🇲🇦
 <tr>
 <td width="50%" valign="top">
 
-<img src="assets/loptune.svg" alt="Lop the pixel bunny with music bars" width="100%">
+<img src="assets/loptune.png" alt="Lop the pixel bunny with music bars" width="100%">
 
 **[Loptune](https://github.com/whoszyx/loptune)** · Tauri · Rust · JavaScript
 
@@ -22,7 +22,7 @@ Free music player for Windows & Android. Full songs, no previews, offline downlo
 </td>
 <td width="50%" valign="top">
 
-<img src="assets/wumpforge.svg" alt="Pixel hammer over an anvil next to a terminal" width="100%">
+<img src="assets/wumpforge.png" alt="Pixel hammer over an anvil next to a terminal" width="100%">
 
 **[WumpForge](https://github.com/whoszyx/wumpforge)** · Node.js · discord.js
 
@@ -33,7 +33,7 @@ An AI agent in your terminal that builds Discord bots with you, diff by diff. `n
 <tr>
 <td width="50%" valign="top">
 
-<img src="assets/streampilot.svg" alt="Pixel paper plane over a streaming scene" width="100%">
+<img src="assets/streampilot.png" alt="Pixel paper plane over a streaming scene" width="100%">
 
 **[StreamPilot](https://github.com/whoszyx/stream-pilot)** · MCP · OBS
 
@@ -42,7 +42,7 @@ Macros, scene packs, and clip-that for OBS, driven by your AI assistant. `npx st
 </td>
 <td width="50%" valign="top">
 
-<img src="assets/codeduel.svg" alt="Pixel crossed swords inside code brackets" width="100%">
+<img src="assets/codeduel.png" alt="Pixel crossed swords inside code brackets" width="100%">
 
 **[Code Duel Arena](https://github.com/whoszyx/code-duel-arena)** · JavaScript · WebSockets
 
