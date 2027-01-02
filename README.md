@@ -1,56 +1,63 @@
 <div align="center">
 
-# zyx
+<img src="assets/banner.svg" alt="Pixel cat sitting on a fence under a full moon" width="100%">
 
-**I build tools people actually use.**
+### I build tools people actually use.
 
-Discord bot developer · Roblox developer · Open-source builder
+Discord bots, Roblox games, and open-source apps — shipped, not just started.
 Founder of [Devyard](https://github.com/devyardlabs) · Morocco 🇲🇦
 
 </div>
 
----
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## What I'm building
+<img src="assets/loptune.svg" alt="Lop the pixel bunny with music bars" width="100%">
 
-🎧 **[Loptune](https://github.com/whoszyx/loptune)** — free open-source music player for Windows & Android. Full songs, no previews, no ads, offline downloads inside the app, synced lyrics, karaoke. First outside contributor already in review.
-`Tauri` · `Rust` · `JavaScript` · [Download](https://github.com/whoszyx/loptune/releases)
+**[Loptune](https://github.com/whoszyx/loptune)** · Tauri · Rust · JavaScript
 
-🔨 **[WumpForge](https://github.com/whoszyx/wumpforge)** — OpenCode-style AI agent in your terminal that builds Discord bots with you. Zero dependencies, diff approval, secrets redacted.
-`Node.js` · `discord.js` · `npx wumpforge`
+Free music player for Windows & Android. Full songs, no previews, offline downloads inside the app. [Download ↗](https://github.com/whoszyx/loptune/releases)
 
-🎬 **[StreamPilot](https://github.com/whoszyx/stream-pilot)** — workflow-first MCP toolkit for OBS: macros, scene packs, clip-that, stream health, driven by your AI assistant.
-`MCP` · `OBS` · `npx stream-pilot`
+</td>
+<td width="50%" valign="top">
 
-⚔️ **[Code Duel Arena](https://github.com/whoszyx/code-duel-arena)** — 1v1 real-time coding battles, ranked Elo, private rooms, spectators.
-`JavaScript` · `WebSockets`
+<img src="assets/wumpforge.svg" alt="Pixel hammer over an anvil next to a terminal" width="100%">
 
-🤖 **Domino** — private all-in-one Discord bot: tickets, levels, giveaways, music, automod, moderation, pixel dashboard.
-`discord.js` · `Express` · `SQLite`
+**[WumpForge](https://github.com/whoszyx/wumpforge)** · Node.js · discord.js
 
-🎮 **Roblox** — simulator games built in Studio: island farming, city building, brainrot rolling. Empty plots players turn alive.
+An AI agent in your terminal that builds Discord bots with you, diff by diff. `npx wumpforge`
 
----
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-## How I work
+<img src="assets/streampilot.svg" alt="Pixel paper plane over a streaming scene" width="100%">
+
+**[StreamPilot](https://github.com/whoszyx/stream-pilot)** · MCP · OBS
+
+Macros, scene packs, and clip-that for OBS, driven by your AI assistant. `npx stream-pilot`
+
+</td>
+<td width="50%" valign="top">
+
+<img src="assets/codeduel.svg" alt="Pixel crossed swords inside code brackets" width="100%">
+
+**[Code Duel Arena](https://github.com/whoszyx/code-duel-arena)** · JavaScript · WebSockets
+
+1v1 real-time coding battles. Ranked Elo, private rooms, spectators. [Play the repo ↗](https://github.com/whoszyx/code-duel-arena)
+
+</td>
+</tr>
+</table>
+
+Also building **Domino**, a private all-in-one Discord bot with a pixel dashboard, and Roblox simulator games in Studio.
 
 - Ship real things: a release to download, a command to run, a game to join.
 - No dead buttons, no fake stats, no previews dressed as full songs.
-- Build in public, review contributors like it matters.
-- Learn by building the next harder thing.
+- Build in public and review contributors like it matters.
 
-## Stack
+**Stack** · JavaScript · TypeScript · Node.js · Rust · Tauri · discord.js · Luau · SQLite · GitHub Actions
 
-JavaScript · TypeScript · Node.js · Rust · Tauri · discord.js · Luau · SQLite · GitHub Actions · HTML/CSS
-
-## Find me
-
-[Devyard](https://github.com/devyardlabs) · [npm: bloompdev](https://www.npmjs.com/~bloompdev) · contactbilalhafdi@gmail.com
-
----
-
-<div align="center">
-
-*Building my career one shipped project at a time.*
-
-</div>
+**Find me** · [Devyard](https://github.com/devyardlabs) · [npm](https://www.npmjs.com/~bloompdev) · contactbilalhafdi@gmail.com
