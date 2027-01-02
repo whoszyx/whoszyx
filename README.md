@@ -17,7 +17,7 @@ Founder of [Devyard](https://github.com/devyardlabs) · Morocco 🇲🇦
 
 **[Loptune](https://github.com/whoszyx/loptune)** · Tauri · Rust · JavaScript
 
-Free music player for Windows & Android. Full songs, no previews, offline downloads inside the app. [Download ↗](https://github.com/whoszyx/loptune/releases)
+Free music player for Windows & Android. Full songs, no previews, synced lyrics, offline downloads inside the app. [Download ↗](https://github.com/whoszyx/loptune/releases)
 
 </td>
 <td width="50%" valign="top">
